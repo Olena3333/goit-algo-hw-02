@@ -2,14 +2,11 @@ from queue import Queue
 import time
 import random
 
-# Черга заявок
-queue = Queue()
+queue = Queue() # Черга заявок
 
-# Лічильник заявок (для унікальних ID)
-request_id = 1
+request_id = 1 # Лічильник заявок (для унікальних ID)
 
-def generate_request():
-    """Створює та додає нову заявку до черги."""
+def generate_request(): #Створює та додає нову заявку до черги
     global request_id
     request = f"Request-{request_id}"
     queue.put(request)
@@ -17,8 +14,7 @@ def generate_request():
     request_id += 1
 
 
-def process_request():
-    """Обробляє одну заявку з черги."""
+def process_request(): #Обробляє одну заявку з черги
     if not queue.empty():
         request = queue.get()
         print(f"Обробляємо заявку: {request}")
@@ -38,7 +34,7 @@ def main():
                 generate_request()
 
             # Обробка заявок
-            process_request()
+            process_request()ç
 
             # Невелика затримка для зручності спостереження
             time.sleep(1)

@@ -17,11 +17,11 @@ def is_palindrome(text: str) -> bool:
 
 # Приклади використання
 test_strings = [
-    "A man a plan a canal Panama",
-    "Ледойдед",
-    "Не паліндром",
-    "Was it a car or a cat I saw",
-    "No lemon no melon"
+    "Lama mama",
+    "pppp pppp",
+    "mal lam",
+    "papa",
+    "param pam pam"
 ]
 
 for s in test_strings:
